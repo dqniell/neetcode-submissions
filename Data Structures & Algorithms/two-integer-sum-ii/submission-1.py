@@ -2,14 +2,12 @@ class Solution:
     def twoSum(self, numbers: List[int], target: int) -> List[int]:
         l = 0
         r = len(numbers) - 1
-
         while l < r: 
-            curr = numbers[l] + numbers[r]
-            if curr < target: 
+            sum = numbers[l] + numbers[r]
+            if sum < target:
                 l += 1
-            elif curr > target: 
+            if sum > target: 
                 r -= 1
-            else: 
+            if sum == target: 
                 return [l + 1, r + 1]
-        
         return []
